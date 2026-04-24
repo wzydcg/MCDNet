@@ -1,9 +1,9 @@
-# MGDNet: Multi-Granularity Difference-aware Network for Pulmonary Lesion Segmentation
+# MCDNet: Morphological-Conditional Dual-view Fusion for 3D Tubular Structure Segmentation
 
-[![stars - MGDNet](https://img.shields.io/github/stars/wzydcg/MGDNet?style=social)](https://github.com/wzydcg/MGDNet)
-[![forks - MGDNet](https://img.shields.io/github/forks/wzydcg/MGDNet?style=social)](https://github.com/wzydcg/MGDNet)
-![language](https://img.shields.io/github/languages/top/wzydcg/MGDNet?color=lightgrey)
-![license](https://img.shields.io/github/license/wzydcg/MGDNet)
+[![stars - MCDNet](https://img.shields.io/github/stars/wzydcg/MCDNet?style=social)](https://github.com/wzydcg/MCDNet)
+[![forks - MCDNet](https://img.shields.io/github/forks/wzydcg/MCDNet?style=social)](https://github.com/wzydcg/MCDNet)
+![language](https://img.shields.io/github/languages/top/wzydcg/MCDNet?color=lightgrey)
+![license](https://img.shields.io/github/license/wzydcg/MCDNet)
 ---
 
 ## Introduction
